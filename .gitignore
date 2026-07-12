@@ -1,0 +1,22 @@
+# Data files (too large for GitHub)
+data/*.pdf
+data/*.PDF
+data/mda_text/
+*.xlsx
+*.csv
+!data/sample/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Checkpoints
+*_checkpoint.xlsx
